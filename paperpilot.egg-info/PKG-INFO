@@ -5,5 +5,6 @@ Summary: An agentic RAG assistant for research papers
 Requires-Python: >=3.12
 Requires-Dist: pymupdf
 Requires-Dist: langchain-core
+Requires-Dist: langchain-text-splitters
 Provides-Extra: dev
 Requires-Dist: pytest; extra == "dev"

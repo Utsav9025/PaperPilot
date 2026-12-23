@@ -7,5 +7,10 @@ paperpilot.egg-info/dependency_links.txt
 paperpilot.egg-info/requires.txt
 paperpilot.egg-info/top_level.txt
 paperpilot/ingestion/__init__.py
+paperpilot/ingestion/chunker.py
+paperpilot/ingestion/loader.py
 paperpilot/ingestion/pdf_loader.py
+paperpilot/ingestion/text_loader.py
+tests/test_chunker.py
+tests/test_document_loader.py
 tests/test_pdf_loader.py
