@@ -25,3 +25,4 @@ sessions.json
 # Operating system
 .DS_Store
 Thumbs.db
+*.egg-info/

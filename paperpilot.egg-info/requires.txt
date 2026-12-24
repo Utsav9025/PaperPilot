@@ -1,6 +1,0 @@
-pymupdf
-langchain-core
-langchain-text-splitters
-
-[dev]
-pytest
