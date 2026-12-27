@@ -9,7 +9,11 @@ dependencies = [
     "langchain-core",
     "langchain-text-splitters",
     "requests",
-    "beautifulsoup4"
+    "beautifulsoup4",
+    "langchain-openai",
+    "langchain-huggingface",
+    "sentence-transformers",
+    "python-dotenv"
 ]
 
 [project.optional-dependencies]
