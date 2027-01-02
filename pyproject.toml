@@ -13,7 +13,8 @@ dependencies = [
     "langchain-openai",
     "langchain-huggingface",
     "sentence-transformers",
-    "python-dotenv"
+    "python-dotenv",
+    "qdrant-client"
 ]
 
 [project.optional-dependencies]
